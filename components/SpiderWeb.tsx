@@ -1,3 +1,5 @@
+"use client"
+
 import React, { useEffect, useRef } from 'react'
 import styles from '../styles/SpiderWeb.module.css'
 
@@ -64,6 +66,22 @@ export default function SpiderWeb({ items, onSelect }:{items: CaseItem[], onSele
     rafRef.current = requestAnimationFrame(step)
     return ()=>{ if(rafRef.current) cancelAnimationFrame(rafRef.current) }
   },[items])
+
+  useEffect(() => {
+    // recalc target positions on resize
+    const ro = new ResizeObserver(() => {
+      const w = svgRef.current?.clientWidth || 1200;
+      const h = svgRef.current?.clientHeight || 800;
+      nodesRef.current.forEach((n,i) => {
+        const angle = (i / items.length) * Math.PI * 2;
+        const radius = Math.min(w,h)*0.28 + (i%2?20:-20);
+        n.tx = w/2 + Math.cos(angle)*radius;
+        n.ty = h/2 + Math.sin(angle)*radius;
+      });
+    });
+    if (svgRef.current) ro.observe(svgRef.current);
+    return () => ro.disconnect();
+  }, [items]);
 
   function handleKey(e:React.KeyboardEvent, id:number){
     if(e.key === 'Enter' || e.key === ' ') onSelect(id)

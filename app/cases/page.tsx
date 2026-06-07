@@ -1,3 +1,5 @@
+"use client"
+
 import SpiderWeb from '../../components/SpiderWeb'
 import CaseModal from '../../components/CaseModal'
 import cases from '../../data/cases.json'

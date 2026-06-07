@@ -1,0 +1,8 @@
+[
+  {"id":1,"title":"Nova Shop","short":"E-commerce redesign","description":"A performance-focused e-commerce redesign with conversion experiments.","color":"#FF7A59","image":"/images/case-placeholder-1.svg","link":"#"},
+  {"id":2,"title":"Orbit","short":"Brand & CMS","description":"Full brand work and headless CMS build for a B2B SaaS.","color":"#1E90FF","image":"/images/case-placeholder-2.svg","link":"#"},
+  {"id":3,"title":"Helix","short":"Mobile-first app","description":"Design and front-end for a mobile-first productivity app.","color":"#00C2FF","image":"/images/case-placeholder-3.svg","link":"#"},
+  {"id":4,"title":"Pulse","short":"Marketing site","description":"Fast marketing site with animations and SEO-first structure.","color":"#8B5CF6","image":"/images/case-placeholder-4.svg","link":"#"},
+  {"id":5,"title":"Beacon","short":"Data viz","description":"Interactive data visualizations and dashboards.","color":"#0B4DA3","image":"/images/case-placeholder-5.svg","link":"#"},
+  {"id":6,"title":"Astra","short":"Prototype","description":"Rapid prototyping and usability testing for an AI feature.","color":"#00B894","image":"/images/case-placeholder-6.svg","link":"#"}
+]

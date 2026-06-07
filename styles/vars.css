@@ -1,0 +1,12 @@
+:root{
+  --accent-blue:#1E90FF;
+  --deep-blue:#0B4DA3;
+  --soft-grey:#F4F6F8;
+  --mid-grey:#9AA3AE;
+  --highlight:#00C2FF;
+  --bg:#ffffff;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:var(--bg); color:#0b1420}
